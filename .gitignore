@@ -1,0 +1,16 @@
+# dbt - Archivos generados y logs
+
+**/logs/
+
+
+# Airflow - Archivos temporales y caches
+**/__pycache__/
+*.py[cod]
+*$py.class
+dags/data_lake/
+
+# Seguridad y Credenciales (¡MUY IMPORTANTE!)
+# Estos archivos contienen contraseñas o datos de usuario
+.env
+**/profiles.yml
+**/.user.yml
